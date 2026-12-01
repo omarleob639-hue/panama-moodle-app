@@ -1,0 +1,11 @@
+/* Estilos de la app móvil de Moodle para Panamá.
+   Colores: azul #005293, rojo #D21034. */
+
+:root {
+  /* Color principal de la app (botones, enlaces, pestañas) */
+  --brand-color: #005293;
+
+  /* Barra superior */
+  --core-header-toolbar-background: #005293;
+  --core-header-toolbar-color: #ffffff;
+}
